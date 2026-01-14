@@ -16,3 +16,24 @@ If you get Windows protected your PC, click More info and then Run anyway
 5. Choose "Download for this computer only"
 
 6. Finish install, approving access when required
+
+7. Install this year's NI FRC Game Tools from https://docs.wpilib.org/en/stable/docs/zero-to-robot/step-2/frc-game-tools.html
+
+8. Get to Roborio 2.0 SD card flash image: open Roborio Imaging Tool, click sd folder icon
+<img width="180" height="142" alt="image" src="https://github.com/user-attachments/assets/a4ba5cdb-1644-451e-a7be-465a9a833409" />
+
+9. Flash image using Balena Etcher
+
+10. Power up radio, attach via ethernet to DS port
+
+11. http://192.168.69.1 see https://frc-radio.vivid-hosting.net/overview/quick-start-guide, there is a Network assistant tool there if you can't get connected
+
+12. Check firmware at bottom of page against current firmware at [firmware releases](https://frc-radio.vivid-hosting.net/overview/firmware-releases), update if needed
+
+13. Set for Robot Radio mode, team 2465, use 'kauaibots' for password, disable 2.4 Ghz
+<img width="751" height="797" alt="image" src="https://github.com/user-attachments/assets/1f62017d-a380-4dd9-b9f7-ec7bb8750bb7" />
+
+
+
+
+
